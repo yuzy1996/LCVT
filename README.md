@@ -34,7 +34,10 @@ All benchmark CSV tables reported in the manuscript and Supplementary Informatio
 3. Run all four real-data benchmark tracks (Track 1: 387-tumor / 1,396-region Dykstra audit; Track 2: 116 held-out TRACERx-421 patients, topology falsification, real CONIPHER `alt_trees` ensemble, and real DFS/OS survival; Track 3: low-SNR clinical ctDNA assimilation; Track 4: Watermelon `Rep1->Rep2` and `D0->D14` longitudinal barcoded scRNA-seq):
    ```bash
    python scripts/run_real_benchmarks.py --data-dir <PROC_DIR> --out-dir results_real
+   python scripts/run_real_discoveries.py --raw-dir <RAW_DIR> --data-dir <PROC_DIR> --out-dir results_real
    ```
+
+> **Strict real-data policy:** `lcvt/data/preprocess_real.py` raises `ValueError` if observed clone labels or phylogenetic edges are missing; no synthetic clone fallback or placeholder survival labels are permitted in real-cohort preprocessing.
 
 ## License
 

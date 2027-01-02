@@ -1,0 +1,8 @@
+Model,Seed,n_test,DFS_CIndex,OS_CIndex
+Clinical_Drivers_L2Cox,42,114,0.64,0.6589
+LCVT_PhyloSummary_Only_L2Cox,42,114,0.5285,0.5328
+LCVT_Parsimonious_L2Cox,42,114,0.6496,0.6638
+LCVT_PhyloSummary_Only_L2Cox,137,114,0.5226,0.5325
+LCVT_Parsimonious_L2Cox,137,114,0.6464,0.663
+LCVT_PhyloSummary_Only_L2Cox,2027,114,0.5099,0.5187
+LCVT_Parsimonious_L2Cox,2027,114,0.6466,0.663

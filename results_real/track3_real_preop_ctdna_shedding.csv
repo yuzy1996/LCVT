@@ -1,0 +1,5 @@
+Cohort,n_pos,n_neg,Feature,Pos_Mean,Neg_Mean,AUROC,MWU_P
+All_Matched_LUAD,8,37,pred_entropy,1.5725,1.506,0.5608,0.6099458929383997
+All_Matched_LUAD,8,37,max_pred_exp,0.634,0.6312,0.473,0.8271666026569453
+All_Matched_LUAD,8,37,mean_pred_shift,0.4335,0.3722,0.6149,0.3265679174924779
+All_Matched_LUAD,8,37,K,8.875,8.2973,0.5642,0.581075662723705
